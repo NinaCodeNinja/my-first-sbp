@@ -21,6 +21,6 @@ public class Note {
 
     private String content;
 
-    private OffsetDateTime date;
+    private OffsetDateTime createdAt;
 
 }

@@ -20,7 +20,7 @@ public class NoteService {
 
     public NoteDto postNote(NoteDto noteDto) {
         Note note = new Note();
-        note.setContent(note.getContent());
+        note.setContent(noteDto.content());
         note.setTitle(noteDto.title());
         noteRepo.save(note);
         return new NoteDto(note.getTitle(), note.getContent());
